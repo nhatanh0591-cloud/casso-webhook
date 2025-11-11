@@ -1,0 +1,24 @@
+{
+  "name": "casso-webhook-server",
+  "version": "1.0.0",
+  "description": "Server webhook để xử lý thanh toán tự động từ Casso",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "build": "echo 'No build step required'",
+    "vercel-build": "echo 'Build completed'"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.5.0",
+    "query-string": "^8.1.0",
+    "firebase-admin": "^11.10.1",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

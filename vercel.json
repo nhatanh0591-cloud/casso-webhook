@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "index.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "index.js"
+    }
+  ],
+  "env": {
+    "CASSO_API_KEY": "@casso_api_key",
+    "CASSO_SECURE_TOKEN": "@casso_secure_token",
+    "FIREBASE_PROJECT_ID": "@firebase_project_id",
+    "WEBHOOK_URL": "@webhook_url",
+    "TRANSACTION_PREFIX": "PHONG",
+    "CASE_INSENSITIVE": "false",
+    "EXPIRATION_DAYS": "3"
+  }
+}
